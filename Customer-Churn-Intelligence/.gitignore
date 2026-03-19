@@ -1,0 +1,25 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook Settings
+.ipynb_checkpoints/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# VS Code Settings
+.vscode/
+
+# Ignore large models or datasets if needed (Current size is small so not strictly ignored, but you can uncomment below to ignore)
+# models/*.pkl
+# data/*.csv
